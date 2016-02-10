@@ -1,9 +1,9 @@
 **Picture upload here:**
 
-_[Photo]_(https://github.com/JenMen/MTEC2280/blob/master/Sora_and_Roxas_by_Harelf_L.jpg)
+[_Photo_](https://github.com/JenMen/MTEC2280/blob/master/Sora_and_Roxas_by_Harelf_L.jpg)
 
 **I/O Worksheets:**
 
-_[Page 1]_(https://github.com/JenMen/MTEC2280/blob/master/ioworksheet(Filled1).pdf)
+[_Page 1_](https://github.com/JenMen/MTEC2280/blob/master/ioworksheet(Filled1).pdf)
 
-_[Page 2]_(https://github.com/JenMen/MTEC2280/blob/master/ioworksheet(Filled2).pdf)
+[_Page 2_](https://github.com/JenMen/MTEC2280/blob/master/ioworksheet(Filled2).pdf)
